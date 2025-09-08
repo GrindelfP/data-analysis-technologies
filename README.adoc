@@ -1,0 +1,7 @@
+= Data Analysis Technologies and Languages =
+
+== Description ==
+The tasks from Data Analysis Technologies and Languages master's course at MSU.
+
+== Task 1: Low-cost monitoring station calibration ==
+
